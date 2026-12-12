@@ -1,0 +1,1059 @@
+{
+  "ficha": "Minha ficha de treino",
+  "nivel": "Avançado",
+  "frequencia": "Segunda a sábado (6x), 1h30 a 2h",
+  "repeticoesPadrao": [
+    12,
+    10,
+    8
+  ],
+  "seriesPadrao": 3,
+  "divisao": {
+    "segunda": "A",
+    "terca": "B",
+    "quarta": "C",
+    "quinta": "D",
+    "sexta": "E",
+    "sabado": "F",
+    "domingo": "descanso"
+  },
+  "treinos": [
+    {
+      "id": "A",
+      "dia": "SEGUNDA",
+      "nome": "Peito e tríceps",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Peck deck",
+          "musculo": "Peito",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            39,
+            44,
+            49
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelos levemente dobrados, na altura do peito",
+            "Feche apertando 1s e abra devagar até alongar"
+          ],
+          "atencao": "Evite abrir além da linha do ombro.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Supino inclinado na máquina",
+          "musculo": "Peito superior",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            20,
+            25,
+            27.5
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Escápulas encaixadas para trás e para baixo",
+            "Desça até alongar e empurre sem travar o cotovelo"
+          ],
+          "atencao": "Evite deixar o ombro subir e roubar o movimento.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Supino reto na máquina",
+          "musculo": "Peito",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            25,
+            30,
+            35
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Pegada na linha do meio do peito",
+            "2s na descida, subida forte"
+          ],
+          "atencao": "Evite tirar a lombar do banco para subir carga.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Crossover na polia, de cima para baixo",
+          "musculo": "Peito inferior",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Tronco levemente inclinado à frente",
+            "Puxe em arco até as mãos se encontrarem na altura do quadril"
+          ],
+          "atencao": "Evite dobrar demais os cotovelos e virar tríceps.",
+          "nota": "No lugar do supino declinado",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Tríceps na polia com corda",
+          "musculo": "Tríceps",
+          "grupo": "Tríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            70,
+            75,
+            80
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelos colados ao corpo",
+            "Estenda e abra a corda no final"
+          ],
+          "atencao": "Evite cotovelo indo para a frente nas séries pesadas.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Tríceps francês na máquina, sentado",
+          "musculo": "Tríceps · cabeça longa",
+          "grupo": "Tríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelos apontados para cima e parados",
+            "Desça até alongar bem atrás da cabeça"
+          ],
+          "atencao": "Evite abrir os cotovelos.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "dia": "TERÇA",
+      "nome": "Quadríceps e panturrilha",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Cadeira extensora",
+          "musculo": "Quadríceps",
+          "grupo": "Quadríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            40,
+            45,
+            50
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Também serve de aquecimento",
+            "Segure 1s no topo e desça em 2s"
+          ],
+          "atencao": "Evite chutar no embalo.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Agachamento no hack",
+          "musculo": "Quadríceps · glúteo",
+          "grupo": "Quadríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 120,
+          "execucao": [
+            "Costas coladas, pés na largura do quadril",
+            "Desça fundo controlando e suba empurrando o chão"
+          ],
+          "atencao": "Evite deixar o joelho entrar para dentro.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Leg press 45°",
+          "musculo": "Quadríceps · glúteo",
+          "grupo": "Quadríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            60,
+            80,
+            100
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 120,
+          "execucao": [
+            "3, 4 e 5 anilhas de 20 por lado",
+            "Desça até ~90° sem tirar o quadril do banco"
+          ],
+          "atencao": "Evite travar o joelho em cima com carga alta.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Panturrilha em pé na máquina",
+          "musculo": "Panturrilha",
+          "grupo": "Panturrilha",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 45,
+          "execucao": [
+            "Desça até alongar bem",
+            "Pausa de 1s em cima"
+          ],
+          "atencao": "Evite amplitude curta e quicando.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "dia": "QUARTA",
+      "nome": "Costas e bíceps",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Puxada alta na máquina",
+          "musculo": "Costas · dorsal",
+          "grupo": "Costas",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Peito alto, puxe com os cotovelos",
+            "Leve até o queixo e volte alongando"
+          ],
+          "atencao": "Evite jogar o corpo para trás.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Remada baixa na máquina",
+          "musculo": "Costas · meio",
+          "grupo": "Costas",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            20,
+            25,
+            30
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Coluna neutra, peito no apoio",
+            "Puxe até o abdômen e aperte as escápulas"
+          ],
+          "atencao": "Evite encolher os ombros.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Remada média na máquina",
+          "musculo": "Costas",
+          "grupo": "Costas",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Pegada na linha do meio do peito",
+            "Cotovelos para trás, segure 1s"
+          ],
+          "atencao": "Evite puxar só com os braços.",
+          "nota": "Confirmar nome da máquina",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Rosca direta na máquina",
+          "musculo": "Bíceps",
+          "grupo": "Bíceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Braços firmes no apoio",
+            "Suba contraindo e desça em 2s"
+          ],
+          "atencao": "Evite tirar o cotovelo do apoio.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Rosca para a cabeça longa na máquina",
+          "musculo": "Bíceps · cabeça longa",
+          "grupo": "Bíceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Braço levemente atrás da linha do corpo",
+            "Alongue bem embaixo antes de subir"
+          ],
+          "atencao": "Evite encurtar a descida.",
+          "nota": "Confirmar nome da máquina",
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "dia": "QUINTA",
+      "nome": "Abdômen, ombro e trapézio",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Abdominal ajoelhado na máquina",
+          "musculo": "Abdômen",
+          "grupo": "Abdômen",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            20,
+            25,
+            30
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 45,
+          "execucao": [
+            "Quadril parado",
+            "Enrole o tronco levando o peito ao quadril"
+          ],
+          "atencao": "Evite puxar com os braços em vez do abdômen.",
+          "nota": "Confirmar nome da máquina",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Abdominal na máquina sentado",
+          "musculo": "Abdômen",
+          "grupo": "Abdômen",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 45,
+          "execucao": [
+            "Pés presos no rolo",
+            "Enrole o tronco soltando o ar"
+          ],
+          "atencao": "Evite dar tranco com o quadril.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Elevação de pernas na paralela",
+          "musculo": "Abdômen inferior",
+          "grupo": "Abdômen",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": null,
+          "tipoCarga": "peso do corpo",
+          "descansoSegundos": 45,
+          "execucao": [
+            "Costas coladas no encosto",
+            "Suba as pernas e desça devagar"
+          ],
+          "atencao": "Evite balançar o corpo.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Elevação lateral com halteres",
+          "musculo": "Ombro lateral",
+          "grupo": "Ombro",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            10,
+            10,
+            10
+          ],
+          "tipoCarga": "cada mão",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelo levemente dobrado",
+            "Suba até a altura do ombro, desça em 2s"
+          ],
+          "atencao": "Evite subir o trapézio junto.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Desenvolvimento na máquina",
+          "musculo": "Ombros",
+          "grupo": "Ombro",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            20,
+            25,
+            30
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Costas coladas no banco",
+            "Desça até a altura das orelhas"
+          ],
+          "atencao": "Evite arquear a lombar.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Elevação frontal com halteres",
+          "musculo": "Ombro anterior",
+          "grupo": "Ombro",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            10,
+            10,
+            10
+          ],
+          "tipoCarga": "cada mão",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Braços quase estendidos",
+            "Suba até a altura dos olhos"
+          ],
+          "atencao": "Evite usar o embalo do tronco.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 7,
+          "nome": "Encolhimento com halteres",
+          "musculo": "Trapézio",
+          "grupo": "Trapézio",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            16,
+            16,
+            16
+          ],
+          "tipoCarga": "cada mão",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Braços estendidos ao lado do corpo",
+            "Suba os ombros e segure 1s"
+          ],
+          "atencao": "Evite girar os ombros.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "dia": "SEXTA",
+      "nome": "Posterior e glúteo",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Cadeira flexora",
+          "musculo": "Posterior de coxa",
+          "grupo": "Posterior",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Rolo acima do calcanhar",
+            "Puxe até o fim e volte em 2s"
+          ],
+          "atencao": "Evite tirar o quadril do banco.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Mesa flexora",
+          "musculo": "Posterior de coxa",
+          "grupo": "Posterior",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Quadril colado na mesa",
+            "Puxe até perto do glúteo"
+          ],
+          "atencao": "Evite empinar o quadril.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Abdutora",
+          "musculo": "Glúteo médio",
+          "grupo": "Glúteo",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            25,
+            30,
+            35
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Tronco levemente à frente",
+            "Abra e segure 1s"
+          ],
+          "atencao": "Evite bater as placas na volta.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Adutora",
+          "musculo": "Parte interna da coxa",
+          "grupo": "Adutores",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Abertura confortável",
+            "Feche controlando e segure 1s"
+          ],
+          "atencao": "Evite abrir além do confortável.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Elevação pélvica na máquina",
+          "musculo": "Glúteo",
+          "grupo": "Glúteo",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            40,
+            45,
+            50
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Queixo baixo, costelas fechadas",
+            "Suba e aperte o glúteo 1s no topo"
+          ],
+          "atencao": "Evite hiperestender a lombar no topo.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Panturrilha sentado",
+          "musculo": "Panturrilha",
+          "grupo": "Panturrilha",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            40,
+            50,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 45,
+          "execucao": [
+            "Desça até alongar, pausa embaixo",
+            "Suba o máximo"
+          ],
+          "atencao": "Evite movimento curto.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "dia": "SÁBADO",
+      "nome": "Superior completo",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Peck deck",
+          "musculo": "Peito",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            39,
+            44,
+            49
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelos levemente dobrados, na altura do peito",
+            "Feche apertando 1s e abra devagar até alongar"
+          ],
+          "atencao": "Evite abrir além da linha do ombro.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Supino inclinado na máquina",
+          "musculo": "Peito superior",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            20,
+            25,
+            27.5
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Escápulas encaixadas para trás e para baixo",
+            "Desça até alongar e empurre sem travar o cotovelo"
+          ],
+          "atencao": "Evite deixar o ombro subir e roubar o movimento.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Supino reto na máquina",
+          "musculo": "Peito",
+          "grupo": "Peito",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            25,
+            30,
+            35
+          ],
+          "tipoCarga": "por lado",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Pegada na linha do meio do peito",
+            "2s na descida, subida forte"
+          ],
+          "atencao": "Evite tirar a lombar do banco para subir carga.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Puxada alta unilateral",
+          "musculo": "Costas · dorsal",
+          "grupo": "Costas",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Um braço por vez, tronco estável",
+            "Puxe o cotovelo em direção ao quadril"
+          ],
+          "atencao": "Evite girar o tronco para ajudar.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Puxada baixa unilateral",
+          "musculo": "Costas",
+          "grupo": "Costas",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            25,
+            30,
+            35
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 90,
+          "execucao": [
+            "Peito alto",
+            "Puxe até a cintura e alongue bem na volta"
+          ],
+          "atencao": "Evite roubar com o tronco.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Rosca direta na máquina",
+          "musculo": "Bíceps",
+          "grupo": "Bíceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Braços firmes no apoio",
+            "Suba contraindo e desça em 2s"
+          ],
+          "atencao": "Evite tirar o cotovelo do apoio.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 7,
+          "nome": "Rosca para a cabeça longa na máquina",
+          "musculo": "Bíceps · cabeça longa",
+          "grupo": "Bíceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            30,
+            35,
+            40
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Braço levemente atrás da linha do corpo",
+            "Alongue bem embaixo antes de subir"
+          ],
+          "atencao": "Evite encurtar a descida.",
+          "nota": "Confirmar nome da máquina",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 8,
+          "nome": "Tríceps na polia com corda",
+          "musculo": "Tríceps",
+          "grupo": "Tríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            70,
+            75,
+            80
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelos colados ao corpo",
+            "Estenda e abra a corda no final"
+          ],
+          "atencao": "Evite cotovelo indo para a frente nas séries pesadas.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 9,
+          "nome": "Tríceps francês na máquina, sentado",
+          "musculo": "Tríceps · cabeça longa",
+          "grupo": "Tríceps",
+          "series": 3,
+          "repeticoes": [
+            12,
+            10,
+            8
+          ],
+          "cargasKg": [
+            50,
+            55,
+            60
+          ],
+          "tipoCarga": "no pino",
+          "descansoSegundos": 60,
+          "execucao": [
+            "Cotovelos apontados para cima e parados",
+            "Desça até alongar bem atrás da cabeça"
+          ],
+          "atencao": "Evite abrir os cotovelos.",
+          "nota": null,
+          "foto": "",
+          "video": ""
+        }
+      ]
+    }
+  ]
+}

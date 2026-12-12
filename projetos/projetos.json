@@ -1,6 +1,20 @@
 {
   "projetos": [
     {
+      "id": "minha-ficha",
+      "titulo": "Minha ficha de treino",
+      "descricao": "Minha ficha de seis treinos (A a F, de segunda a sábado) com escada de carga por série, timer de descanso, aviso de quando subir carga, recordes e volume da semana. Os dados ficam salvos no celular, separados da ficha do Ivo.",
+      "tipo": "site",
+      "arquivos": [
+        "index.html",
+        "minha-ficha-treinos.json"
+      ],
+      "principal": "index.html",
+      "capa": "capa.jpg",
+      "salvarDados": true,
+      "data": "2026-12-12"
+    },
+    {
       "id": "ficha-ivo",
       "titulo": "Ficha de treino do Ivo",
       "descricao": "Ficha interativa do Ivo: 4 treinos (A, B, C e D) com registro de carga por série, timer de descanso, histórico, evolução de peso, medidas e fotos, e dicas da fase. Os dados ficam salvos no celular dele.",
@@ -27,5 +41,5 @@
       "data": "2026-12-02"
     }
   ],
-  "atualizado": "2026-12-12T14:23:53.008Z"
+  "atualizado": "2026-12-12T15:54:34.350Z"
 }
