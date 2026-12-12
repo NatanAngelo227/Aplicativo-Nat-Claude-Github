@@ -1,0 +1,600 @@
+{
+  "aluno": "Ivo",
+  "objetivo": "Emagrecimento com ganho de massa magra (combater flacidez)",
+  "frequencia": "4x por semana",
+  "divisao": {
+    "segunda": "A",
+    "terca": "B",
+    "quarta": "descanso",
+    "quinta": "C",
+    "sexta": "D",
+    "sabado": "descanso",
+    "domingo": "descanso"
+  },
+  "treinos": [
+    {
+      "id": "A",
+      "dia": "SEGUNDA",
+      "nome": "Superiores",
+      "foco": "Peito, costas, ombro e braços",
+      "aquecimento": "5–10 min de esteira ou bike + 1 série leve do 1º exercício",
+      "cardioFinal": "15–20 min moderado (esteira inclinada, bike ou escada), ritmo de conversa",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Supino reto na máquina",
+          "equipamento": "Máquina de supino reto",
+          "musculo": "Peito · tríceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Ajuste o banco para a pegada ficar na linha do peito",
+            "Encaixe as escápulas para trás e para baixo",
+            "Empurre sem travar o cotovelo e volte em 2 segundos"
+          ],
+          "erroComum": "Ombro subindo em direção à orelha.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Puxada frontal no pulley",
+          "equipamento": "Pulley alto · barra longa",
+          "musculo": "Costas · bíceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Prenda as coxas no apoio e mantenha o peito alto",
+            "Puxe a barra até o queixo levando os cotovelos para baixo",
+            "Volte devagar até esticar os braços"
+          ],
+          "erroComum": "Jogar o corpo para trás e puxar no embalo.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Supino inclinado na máquina",
+          "equipamento": "Máquina de supino inclinado",
+          "musculo": "Peito superior · ombro",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 75,
+          "comoFazer": [
+            "Mesmo encaixe de escápulas do supino reto",
+            "Empurre para cima e à frente",
+            "Controle a volta até alongar o peito"
+          ],
+          "erroComum": "Arquear demais a lombar.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Remada baixa sentada",
+          "equipamento": "Polia baixa · triângulo",
+          "musculo": "Costas",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 75,
+          "comoFazer": [
+            "Sente com a coluna reta e os joelhos levemente dobrados",
+            "Puxe o triângulo até o umbigo",
+            "Aperte as costas 1 segundo e volte controlado"
+          ],
+          "erroComum": "Encurvar as costas na volta.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Desenvolvimento na máquina",
+          "equipamento": "Máquina de desenvolvimento",
+          "musculo": "Ombros",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 75,
+          "comoFazer": [
+            "Costas coladas no banco",
+            "Comece com a pegada na altura das orelhas",
+            "Empurre até quase estender os braços"
+          ],
+          "erroComum": "Descer menos que a altura das orelhas.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Elevação lateral",
+          "equipamento": "Halteres",
+          "musculo": "Ombro lateral",
+          "series": 3,
+          "repeticoes": "12–15",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Em pé, halteres ao lado do corpo",
+            "Cotovelos levemente dobrados",
+            "Suba até a altura dos ombros e desça devagar"
+          ],
+          "erroComum": "Usar carga demais e balançar o tronco.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 7,
+          "nome": "Tríceps na polia com corda",
+          "equipamento": "Polia alta · corda",
+          "musculo": "Tríceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Cotovelos colados ao lado do corpo",
+            "Estenda os braços para baixo",
+            "Abra a corda no final do movimento"
+          ],
+          "erroComum": "Cotovelo indo para a frente.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 8,
+          "nome": "Rosca direta com barra W",
+          "equipamento": "Barra W",
+          "musculo": "Bíceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Pegada na parte angulada da barra",
+            "Cotovelos parados ao lado do corpo",
+            "Suba contraindo e desça em 2 segundos"
+          ],
+          "erroComum": "Balançar o quadril para subir.",
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "dia": "TERÇA",
+      "nome": "Inferiores",
+      "foco": "Quadríceps (frente da coxa)",
+      "aquecimento": "5–10 min de esteira ou bike + 1 série leve do 1º exercício",
+      "cardioFinal": "15–20 min moderado (esteira inclinada, bike ou escada), ritmo de conversa",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Agachamento no hack",
+          "equipamento": "Máquina hack",
+          "musculo": "Quadríceps · glúteo",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Costas e ombros bem apoiados",
+            "Pés na largura do quadril na plataforma",
+            "Desça controlado até ~90° e suba empurrando o chão"
+          ],
+          "erroComum": "Joelho entrando para dentro.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Leg press 45°",
+          "equipamento": "Leg press 45°",
+          "musculo": "Quadríceps · glúteo",
+          "series": 4,
+          "repeticoes": "12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Pés na largura do quadril, no meio da plataforma",
+            "Destrave e desça até ~90° no joelho",
+            "Empurre sem travar o joelho lá em cima"
+          ],
+          "erroComum": "Tirar o quadril do banco no fundo.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Cadeira extensora",
+          "equipamento": "Cadeira extensora",
+          "musculo": "Quadríceps",
+          "series": 3,
+          "repeticoes": "12–15",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Ajuste o rolo logo acima do tornozelo",
+            "Estenda e segure 1 segundo em cima",
+            "Desça em 2 segundos"
+          ],
+          "erroComum": "Chutar no embalo.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Mesa flexora",
+          "equipamento": "Mesa flexora",
+          "musculo": "Posterior de coxa",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Deite com o joelho na borda da mesa",
+            "Puxe o rolo até perto do glúteo",
+            "Volte devagar"
+          ],
+          "erroComum": "Levantar o quadril da mesa.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Abdutora",
+          "equipamento": "Cadeira abdutora",
+          "musculo": "Glúteo lateral",
+          "series": 3,
+          "repeticoes": "15",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Costas apoiadas, joelhos nas almofadas",
+            "Abra controlando e segure 1 segundo",
+            "Feche sem bater as placas"
+          ],
+          "erroComum": "Bater as placas na volta.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Panturrilha em pé",
+          "equipamento": "Máquina de panturrilha em pé",
+          "musculo": "Panturrilha",
+          "series": 3,
+          "repeticoes": "15",
+          "descansoSegundos": 45,
+          "comoFazer": [
+            "Ponta dos pés na borda do degrau",
+            "Desça até alongar bem",
+            "Suba o máximo na ponta dos pés"
+          ],
+          "erroComum": "Amplitude curta e rápida.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 7,
+          "nome": "Prancha",
+          "equipamento": "Colchonete",
+          "musculo": "Core",
+          "series": 3,
+          "repeticoes": "30s",
+          "descansoSegundos": 45,
+          "comoFazer": [
+            "Antebraços no chão, cotovelos abaixo dos ombros",
+            "Corpo reto da cabeça aos pés",
+            "Contraia abdômen e glúteo e respire"
+          ],
+          "erroComum": "Quadril caindo ou empinado.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 8,
+          "nome": "Abdominal na máquina",
+          "equipamento": "Máquina de abdominal",
+          "musculo": "Abdômen",
+          "series": 3,
+          "repeticoes": "15",
+          "descansoSegundos": 45,
+          "comoFazer": [
+            "Comece com carga leve",
+            "Enrole o tronco para baixo",
+            "Solte o ar ao contrair"
+          ],
+          "erroComum": "Puxar com os braços.",
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "dia": "QUINTA",
+      "nome": "Superiores",
+      "foco": "Costas, peito e braços (variação)",
+      "aquecimento": "5–10 min de esteira ou bike + 1 série leve do 1º exercício",
+      "cardioFinal": "15–20 min moderado (esteira inclinada, bike ou escada), ritmo de conversa",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Puxada com pegada neutra",
+          "equipamento": "Pulley alto · triângulo",
+          "musculo": "Costas · bíceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Peito alto, leve inclinação para trás",
+            "Puxe com os cotovelos rente ao corpo",
+            "Volte até esticar bem os braços"
+          ],
+          "erroComum": "Puxar só com os braços.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Supino reto com halteres",
+          "equipamento": "Banco reto · halteres",
+          "musculo": "Peito · tríceps",
+          "series": 3,
+          "repeticoes": "10–12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Deite com os halteres na linha do peito",
+            "Empurre aproximando os halteres em cima",
+            "Desça devagar, cotovelos a ~45°"
+          ],
+          "erroComum": "Descer rápido e perder o controle.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Remada articulada",
+          "equipamento": "Máquina de remada articulada",
+          "musculo": "Costas",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 75,
+          "comoFazer": [
+            "Peito apoiado na almofada",
+            "Puxe levando os cotovelos para trás",
+            "Aperte as costas e volte controlado"
+          ],
+          "erroComum": "Encolher os ombros.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Crucifixo no peck deck",
+          "equipamento": "Peck deck",
+          "musculo": "Peito",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Pegadas na altura do peito",
+            "Cotovelos levemente dobrados",
+            "Feche à frente do peito e abra devagar"
+          ],
+          "erroComum": "Abrir demais e forçar o ombro.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Crucifixo inverso",
+          "equipamento": "Peck deck (invertido)",
+          "musculo": "Ombro posterior",
+          "series": 3,
+          "repeticoes": "15",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Sente de frente para a máquina",
+            "Abra os braços para trás com controle",
+            "Aperte o meio das costas 1 segundo"
+          ],
+          "erroComum": "Carga alta e trancos.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Rosca alternada",
+          "equipamento": "Halteres",
+          "musculo": "Bíceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Em pé, palmas viradas para o corpo",
+            "Suba girando o punho para cima",
+            "Um braço de cada vez, sem balançar"
+          ],
+          "erroComum": "Balançar o corpo.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 7,
+          "nome": "Tríceps francês na polia",
+          "equipamento": "Polia · corda",
+          "musculo": "Tríceps",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "De costas para a polia, corda atrás da cabeça",
+            "Cotovelos apontados para a frente e parados",
+            "Estenda os braços acima da cabeça"
+          ],
+          "erroComum": "Cotovelos abrindo.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 8,
+          "nome": "Abdominal infra",
+          "equipamento": "Colchonete",
+          "musculo": "Abdômen inferior",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 45,
+          "comoFazer": [
+            "Deitado, mãos ao lado do corpo",
+            "Suba as pernas tirando um pouco o quadril do chão",
+            "Desça devagar sem desgrudar a lombar"
+          ],
+          "erroComum": "Lombar descolando no fim da descida.",
+          "foto": "",
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "dia": "SEXTA",
+      "nome": "Inferiores",
+      "foco": "Posterior de coxa e glúteo",
+      "aquecimento": "5–10 min de esteira ou bike + 1 série leve do 1º exercício",
+      "cardioFinal": "15–20 min moderado (esteira inclinada, bike ou escada), ritmo de conversa",
+      "exercicios": [
+        {
+          "ordem": 1,
+          "nome": "Agachamento no smith",
+          "equipamento": "Smith",
+          "musculo": "Quadríceps · glúteo",
+          "series": 3,
+          "repeticoes": "10–12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Barra nos trapézios, pés um pouco à frente",
+            "Desça até a coxa ficar paralela ao chão",
+            "Suba empurrando com o pé inteiro"
+          ],
+          "erroComum": "Calcanhar saindo do chão.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 2,
+          "nome": "Stiff com halteres",
+          "equipamento": "Halteres",
+          "musculo": "Posterior · glúteo",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 90,
+          "comoFazer": [
+            "Joelhos levemente dobrados",
+            "Leve o quadril para trás com a coluna reta",
+            "Desça até alongar e volte apertando o glúteo"
+          ],
+          "erroComum": "Arredondar as costas.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 3,
+          "nome": "Elevação pélvica",
+          "equipamento": "Máquina ou barra + banco",
+          "musculo": "Glúteo",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 75,
+          "comoFazer": [
+            "Parte de cima das costas no banco",
+            "Suba o quadril até alinhar com o tronco",
+            "Aperte o glúteo 1 segundo em cima"
+          ],
+          "erroComum": "Empurrar com a lombar em vez do glúteo.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 4,
+          "nome": "Cadeira flexora",
+          "equipamento": "Cadeira flexora",
+          "musculo": "Posterior de coxa",
+          "series": 3,
+          "repeticoes": "12",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Rolo logo acima do calcanhar",
+            "Puxe até o fim do movimento",
+            "Volte devagar"
+          ],
+          "erroComum": "Volta rápida, sem controle.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 5,
+          "nome": "Afundo estático",
+          "equipamento": "Halteres ou smith",
+          "musculo": "Quadríceps · glúteo",
+          "series": 3,
+          "repeticoes": "10/perna",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Um pé à frente, outro atrás",
+            "Desça até o joelho de trás quase tocar o chão",
+            "Tronco reto; troque de perna após a série"
+          ],
+          "erroComum": "Joelho da frente passando muito do pé.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 6,
+          "nome": "Adutora",
+          "equipamento": "Cadeira adutora",
+          "musculo": "Parte interna da coxa",
+          "series": 3,
+          "repeticoes": "15",
+          "descansoSegundos": 60,
+          "comoFazer": [
+            "Costas apoiadas, abertura confortável",
+            "Feche controlando",
+            "Segure 1 segundo e volte"
+          ],
+          "erroComum": "Abrir além do confortável.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 7,
+          "nome": "Panturrilha sentado",
+          "equipamento": "Panturrilha sentado",
+          "musculo": "Panturrilha",
+          "series": 3,
+          "repeticoes": "15",
+          "descansoSegundos": 45,
+          "comoFazer": [
+            "Almofada sobre as coxas",
+            "Desça até alongar, pausa embaixo",
+            "Suba o máximo"
+          ],
+          "erroComum": "Movimento curto.",
+          "foto": "",
+          "video": ""
+        },
+        {
+          "ordem": 8,
+          "nome": "Prancha lateral",
+          "equipamento": "Colchonete",
+          "musculo": "Core lateral",
+          "series": 3,
+          "repeticoes": "20s/lado",
+          "descansoSegundos": 45,
+          "comoFazer": [
+            "Antebraço no chão, abaixo do ombro",
+            "Quadril alto, corpo alinhado",
+            "Segure e troque de lado"
+          ],
+          "erroComum": "Quadril caindo.",
+          "foto": "",
+          "video": ""
+        }
+      ]
+    }
+  ]
+}

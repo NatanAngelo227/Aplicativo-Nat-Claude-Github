@@ -1,6 +1,20 @@
 {
   "projetos": [
     {
+      "id": "ficha-ivo",
+      "titulo": "Ficha de treino do Ivo",
+      "descricao": "Ficha interativa do Ivo: 4 treinos (A, B, C e D) com registro de carga por série, timer de descanso, histórico, evolução de peso, medidas e fotos, e dicas da fase. Os dados ficam salvos no celular dele.",
+      "tipo": "site",
+      "arquivos": [
+        "index.html",
+        "treinos-ivo.json"
+      ],
+      "principal": "index.html",
+      "capa": "capa.jpg",
+      "salvarDados": true,
+      "data": "2026-12-12"
+    },
+    {
       "id": "mapas-da-bateria",
       "titulo": "Mapas da Bateria",
       "descricao": "8 músicas com o mapa de cada parte: verso, refrão, ponte, contagem de compassos, aviso da virada e click. Toque em “Carregar vídeos/áudios”, escolha o vídeo da música e dê play. O mapa anda junto com a música.\n\nMúsicas: Consagração / Louvor ao Rei · A Ele a Glória · Tudo é Pra Tua Glória · O Escudo + Sou Um Milagre · Sublime + Canção Que Não Envelhece · Meia-Noite · Quebra o Silêncio · Os Que Olham Para Ti.",
@@ -13,5 +27,5 @@
       "data": "2026-12-02"
     }
   ],
-  "atualizado": "2026-12-12T13:34:15.773Z"
+  "atualizado": "2026-12-12T14:23:53.008Z"
 }

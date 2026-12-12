@@ -7,7 +7,8 @@
 //   node scripts/novo-projeto.mjs --titulo "Reels" --capa capa.jpg video.mp4
 //   node scripts/novo-projeto.mjs --remover id-do-projeto
 //
-// Opções: --tipo site|pdf|imagens|video (detectado sozinho), --data AAAA-MM-DD, --id meu-id, --capa imagem.
+// Opções: --tipo site|pdf|imagens|video (detectado sozinho), --data AAAA-MM-DD, --id meu-id, --capa imagem,
+//         --salvar-dados (só para sites NOSSOS que precisam guardar dados no aparelho, ex.: fichas de treino).
 // Depois: git add -A && git commit -m "..." && git push
 import { readFileSync, writeFileSync, mkdirSync, cpSync, statSync, readdirSync, rmSync, existsSync, copyFileSync } from 'node:fs';
 import { join, basename, extname, relative, dirname, resolve } from 'node:path';
@@ -24,7 +25,8 @@ const args = process.argv.slice(2);
 const op = {};
 const arquivos = [];
 for (let i = 0; i < args.length; i++) {
-  if (args[i].startsWith('--')) op[args[i].slice(2)] = args[++i];
+  if (args[i] === '--salvar-dados') op['salvar-dados'] = true;
+  else if (args[i].startsWith('--')) op[args[i].slice(2)] = args[++i];
   else arquivos.push(args[i]);
 }
 
@@ -137,6 +139,7 @@ const entrada = {
   arquivos: lista,
   ...(tipo === 'site' ? { principal } : {}),
   capa,
+  ...(op['salvar-dados'] && tipo === 'site' ? { salvarDados: true } : {}),
   data: op.data || new Date().toLocaleDateString('sv-SE'),
 };
 indice.projetos.unshift(entrada);

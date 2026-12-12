@@ -186,7 +186,7 @@ function verSite(p, corpo) {
   const tam = localStorage.getItem('tamanho-site') || 'total';
   corpo.innerHTML = `<div class="moldura-site ${tam === 'celular' ? 'celular' : ''}">
     <iframe src="${esc(urlArquivo(p, principal(p)))}" title="${esc(p.titulo)}"
-      sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads allow-presentation"
+      sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads allow-presentation${p.salvarDados ? ' allow-same-origin' : ''}"
       allow="fullscreen; autoplay; clipboard-write" loading="eager"></iframe></div>`;
   marcarTamanho(tam);
 }
