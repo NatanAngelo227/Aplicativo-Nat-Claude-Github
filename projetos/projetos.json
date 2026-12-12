@@ -1,0 +1,53 @@
+{
+  "projetos": [
+    {
+      "id": "exemplo-site",
+      "titulo": "Exemplo de site",
+      "descricao": "Uma página HTML de exemplo. Sites e landing pages abrem dentro do app, funcionando. Pode excluir no Painel.",
+      "tipo": "site",
+      "arquivos": [
+        "index.html"
+      ],
+      "principal": "index.html",
+      "capa": "capa.jpg",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "exemplo-pdf",
+      "titulo": "Exemplo de PDF",
+      "descricao": "Uma proposta em PDF de 3 páginas. Abre direto no app, inclusive no Android, e pode ser baixada.",
+      "tipo": "pdf",
+      "arquivos": [
+        "proposta-exemplo.pdf"
+      ],
+      "capa": "capa.jpg",
+      "data": "2026-12-11"
+    },
+    {
+      "id": "exemplo-carrossel",
+      "titulo": "Exemplo de carrossel",
+      "descricao": "Quatro imagens que a pessoa passa de lado, como no Instagram.",
+      "tipo": "imagens",
+      "arquivos": [
+        "slide-1.jpg",
+        "slide-2.jpg",
+        "slide-3.jpg",
+        "slide-4.jpg"
+      ],
+      "capa": "capa.jpg",
+      "data": "2026-12-10"
+    },
+    {
+      "id": "exemplo-video",
+      "titulo": "Exemplo de vídeo",
+      "descricao": "Um vídeo curto em MP4, que toca dentro do app.",
+      "tipo": "video",
+      "arquivos": [
+        "video-exemplo.mp4"
+      ],
+      "capa": "capa.jpg",
+      "data": "2026-12-09"
+    }
+  ],
+  "atualizado": "2026-12-12T13:01:30.666Z"
+}

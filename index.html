@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Projetos</title>
+  <meta name="description" content="Projetos para ver, baixar e compartilhar.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Projetos">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topo">
+      <div class="marca">
+        <img src="icons/icon-192.png" alt="" class="marca-icone" width="40" height="40">
+        <div>
+          <h1 id="app-nome">Projetos</h1>
+          <p id="app-subtitulo" class="sub"></p>
+        </div>
+      </div>
+      <button id="btn-instalar" class="btn btn-acento" hidden>Instalar app</button>
+    </header>
+
+    <div id="aviso-ios" class="aviso" hidden>
+      <p><strong>Instale no iPhone:</strong> toque em <span class="ico-share" aria-label="Compartilhar"></span> <em>Compartilhar</em> e depois em <em>Adicionar à Tela de Início</em>.</p>
+      <button class="aviso-fechar" aria-label="Fechar">×</button>
+    </div>
+
+    <main id="inicio">
+      <div class="barra">
+        <label class="busca">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="busca" type="search" placeholder="Buscar projeto" autocomplete="off">
+        </label>
+        <nav id="filtros" class="filtros" aria-label="Filtrar por tipo"></nav>
+      </div>
+      <section id="grade" class="grade" aria-live="polite"></section>
+      <div id="vazio" class="vazio" hidden></div>
+    </main>
+
+    <footer class="rodape">
+      <span id="rodape-texto"></span>
+      <a href="#/painel" class="link-painel">Painel</a>
+    </footer>
+  </div>
+
+  <div id="visor" class="visor" hidden role="dialog" aria-modal="true" aria-labelledby="visor-titulo">
+    <div class="visor-barra">
+      <button id="visor-voltar" class="btn-ico" aria-label="Voltar">
+        <svg viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></svg>
+      </button>
+      <div class="visor-titulos">
+        <h2 id="visor-titulo"></h2>
+        <span id="visor-tipo" class="sub"></span>
+      </div>
+      <div class="visor-acoes">
+        <div id="visor-tamanhos" class="tamanhos" hidden>
+          <button data-tam="celular" aria-label="Ver no celular" title="Celular"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/></svg></button>
+          <button data-tam="total" aria-label="Ver em tela cheia" title="Tela cheia" class="ativo"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M9 20h6"/></svg></button>
+        </div>
+        <button id="visor-info" class="btn-ico" aria-label="Detalhes"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></button>
+        <button id="visor-compartilhar" class="btn-ico" aria-label="Compartilhar"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+        <a id="visor-abrir" class="btn-ico" target="_blank" rel="noopener" aria-label="Abrir ou baixar"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+      </div>
+    </div>
+    <div id="visor-corpo" class="visor-corpo"></div>
+    <aside id="visor-detalhes" class="detalhes" hidden></aside>
+  </div>
+
+  <div id="painel" class="painel" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>
